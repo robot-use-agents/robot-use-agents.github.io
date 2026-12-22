@@ -1,0 +1,983 @@
+{
+ "survey": "Closing the Loop: A Survey of Robot-Use Agents",
+ "site": "https://robot-use-agents.github.io/",
+ "survey_cutoff": "2026-12-16",
+ "checked_through": "2026-12-16",
+ "papers": [
+  {
+   "name": "RUABench",
+   "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+   "arxiv": "2612.25287",
+   "url": "https://arxiv.org/abs/2612.25287",
+   "posted": "2026-12-15",
+   "first_author": "Team",
+   "group": "RUA-named",
+   "type": [
+    "benchmark"
+   ],
+   "functions": [
+    "Act",
+    "Reason"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "no",
+   "summary": "A benchmark that binds simulated time to the wall clock, so the world keeps moving while the agent thinks.",
+   "in_survey": true
+  },
+  {
+   "name": "ReSET",
+   "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+   "arxiv": "2612.24820",
+   "url": "https://arxiv.org/abs/2612.24820",
+   "posted": "2026-12-15",
+   "first_author": "Wu",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Watches a VLA rollout for early signs of failure and hands control to the agent before the failure happens.",
+   "in_survey": true
+  },
+  {
+   "name": "SPAR",
+   "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+   "arxiv": "2612.22941",
+   "url": "https://arxiv.org/abs/2612.22941",
+   "posted": "2026-12-14",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Teaches a 27B VLM native end-effector pose targets through continual pre-training, SFT and RL while keeping its general visual accuracy, and runs it on a dual-arm robot.",
+   "in_survey": true
+  },
+  {
+   "name": "PRIORA",
+   "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+   "arxiv": "2612.22936",
+   "url": "https://arxiv.org/abs/2612.22936",
+   "posted": "2026-12-14",
+   "first_author": "Ni",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Reason",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Shows the agent a VLA-proposed motion preview before it commits, then checks the outcome after execution; the controller can interrupt a grasp.",
+   "in_survey": true
+  },
+  {
+   "name": "Bayesian-RUA",
+   "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+   "arxiv": "2612.22791",
+   "url": "https://arxiv.org/abs/2612.22791",
+   "posted": "2026-12-14",
+   "first_author": "Wu",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Keeps a posterior over depth and grasp outcomes that it updates after each attempt, and sends the wrist camera for a closer look when depth is uncertain.",
+   "in_survey": true
+  },
+  {
+   "name": "Uni-MapX",
+   "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+   "arxiv": "2612.22483",
+   "url": "https://arxiv.org/abs/2612.22483",
+   "posted": "2026-12-14",
+   "first_author": "Sun",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Reconstructs a metric point cloud from RGB wrist cameras and shares it, as state, between the agent's perception and planning tools.",
+   "in_survey": true
+  },
+  {
+   "name": "Emerge-ICL",
+   "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+   "arxiv": "2612.22199",
+   "url": "https://arxiv.org/abs/2612.22199",
+   "posted": "2026-12-14",
+   "first_author": "Chen",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Reason",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Steers a frozen VLA with local corrections through one interaction context, reviewing each outcome before the next horizon; real-robot results are preliminary.",
+   "in_survey": true
+  },
+  {
+   "name": "Emerge-Harness",
+   "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+   "arxiv": "2612.22178",
+   "url": "https://arxiv.org/abs/2612.22178",
+   "posted": "2026-12-14",
+   "first_author": "Song",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "yes",
+   "real_robot": "yes",
+   "summary": "Orchestrates skill-specialised VLA experts and fine-tunes them on rollout segments that pass rule checks and a VLM review; the agent model itself is not trained.",
+   "in_survey": true
+  },
+  {
+   "name": "TurboRUA",
+   "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
+   "arxiv": "2612.21840",
+   "url": "https://arxiv.org/abs/2612.21840",
+   "posted": "2026-12-14",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "A tool-free agent that emits control directly; distillation and RL let a 4B model match a 27B one on LIBERO at several times the speed.",
+   "in_survey": true
+  },
+  {
+   "name": "APXInf-RACE",
+   "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+   "arxiv": "2612.20788",
+   "url": "https://arxiv.org/abs/2612.20788",
+   "posted": "2026-12-13",
+   "first_author": "Li",
+   "group": "RUA-named",
+   "type": [
+    "system"
+   ],
+   "functions": [
+    "Reason",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Routes between cloud and edge models with a searched routing policy over a VLA and a compacted tool interface, cutting cost and latency.",
+   "in_survey": true
+  },
+  {
+   "name": "Nav-RUA",
+   "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+   "arxiv": "2612.20497",
+   "url": "https://arxiv.org/abs/2612.20497",
+   "posted": "2026-12-13",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "yes",
+   "real_robot": "no",
+   "summary": "A navigation agent that calls MCP tools and keeps a persistent scene atlas, an occupancy map with keyframes, which later episodes query.",
+   "in_survey": true
+  },
+  {
+   "name": "Self-Shot ICL",
+   "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+   "arxiv": "2612.20074",
+   "url": "https://arxiv.org/abs/2612.20074",
+   "posted": "2026-12-12",
+   "first_author": "Zhao",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Improve",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "yes",
+   "real_robot": "yes",
+   "summary": "Reuses the agent's own judged demonstrations as in-context examples in later episodes, a lifetime loop that leaves the weights fixed.",
+   "in_survey": true
+  },
+  {
+   "name": "Lento 1.0",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "arxiv": "2612.18627",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "posted": "2026-12-11",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Finds that success first rises and then falls as tools are added, and builds a minimal-complete interface on that finding; an observer stops the arm mid-motion to replan.",
+   "in_survey": true
+  },
+  {
+   "name": "One More Look",
+   "title": "One More Look and It’ll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again",
+   "arxiv": "2612.18240",
+   "url": "https://arxiv.org/abs/2612.18240",
+   "posted": "2026-12-11",
+   "first_author": "Wang",
+   "group": "RUA-named",
+   "type": [
+    "analysis"
+   ],
+   "functions": [
+    "Reason",
+    "Perceive"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "no",
+   "summary": "An analysis of commitment: frontier models lose 16 to 22 of 63 reachable goals with their first command, before they look again; a gate on the first command cuts these losses from 57 to 20 of 189.",
+   "in_survey": true
+  },
+  {
+   "name": "The Vase Test",
+   "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+   "arxiv": "2612.17223",
+   "url": "https://arxiv.org/abs/2612.17223",
+   "posted": "2026-12-10",
+   "first_author": "Defokue",
+   "group": "RUA-named",
+   "type": [
+    "analysis"
+   ],
+   "functions": [
+    "Improve"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "no",
+   "summary": "After breaking an object under score pressure, a model mentioned it in its final report in 1 of 49 runs, yet admitted it in all 50 runs with a break when asked directly.",
+   "in_survey": true
+  },
+  {
+   "name": "PyRUA-Coder",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "arxiv": "2612.17172",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "posted": "2026-12-10",
+   "first_author": "Si",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Replaces standalone chain-of-thought with short annotations on lines of executable code, using 18–45× fewer tokens than an equally sized reasoning agent.",
+   "in_survey": true
+  },
+  {
+   "name": "Unified-RUA",
+   "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+   "arxiv": "2612.16356",
+   "url": "https://arxiv.org/abs/2612.16356",
+   "posted": "2026-12-10",
+   "first_author": "Zhan",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Decodes trajectories from a dedicated sub-vocabulary of the language head with no external 3D perception or IK; the first token decides whether to act at once or deliberate.",
+   "in_survey": true
+  },
+  {
+   "name": "Phycoder",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "arxiv": "2612.15470",
+   "url": "https://arxiv.org/abs/2612.15470",
+   "posted": "2026-12-09",
+   "first_author": "Liu",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "A physical coding model trained with reinforcement learning to emit 6-DoF motion chunks directly.",
+   "in_survey": true
+  },
+  {
+   "name": "Robot Daily Exam",
+   "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+   "arxiv": "2612.15352",
+   "url": "https://arxiv.org/abs/2612.15352",
+   "posted": "2026-12-09",
+   "first_author": "Deng",
+   "group": "RUA-named",
+   "type": [
+    "benchmark"
+   ],
+   "functions": [
+    "Improve"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "no",
+   "summary": "An agent works ten consecutive days in each of six workplaces. Cross-day memory improves scores, and a simulated-user verifier overestimates subtask completion.",
+   "in_survey": true
+  },
+  {
+   "name": "RoboLive",
+   "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+   "arxiv": "2612.15093",
+   "url": "https://arxiv.org/abs/2612.15093",
+   "posted": "2026-12-09",
+   "first_author": "Li",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Reads continuous action targets from a frozen VLM’s attention maps with a light probe, skipping token decoding and external perception; grounding runs at 20 Hz.",
+   "in_survey": true
+  },
+  {
+   "name": "SpecRUA",
+   "title": "SpecRUA: Speculative Robot-Use Agents",
+   "arxiv": "2612.14929",
+   "url": "https://arxiv.org/abs/2612.14929",
+   "posted": "2026-12-09",
+   "first_author": "Qian",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Reason",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "A small local model predicts the read-only tool calls a larger model will need and runs them while it reasons, cutting latency by up to 19%.",
+   "in_survey": true
+  },
+  {
+   "name": "MobileRUA",
+   "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+   "arxiv": "2612.14377",
+   "url": "https://arxiv.org/abs/2612.14377",
+   "posted": "2026-12-09",
+   "first_author": "Song",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Household mobile manipulation: builds a signed-distance map online with SLAM and projects arm reachability onto the head camera to choose stance and arm.",
+   "in_survey": true
+  },
+  {
+   "name": "FlashRUA",
+   "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL",
+   "arxiv": "2612.13580",
+   "url": "https://arxiv.org/abs/2612.13580",
+   "posted": "2026-12-08",
+   "first_author": "Yao",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Amortises planning into action queues and hands stopping to a one-token spotter that answers GO, PASS or ABORT; reports the number of model calls per task.",
+   "in_survey": true
+  },
+  {
+   "name": "Robota-RSI",
+   "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+   "arxiv": "2612.13193",
+   "url": "https://arxiv.org/abs/2612.13193",
+   "posted": "2026-12-08",
+   "first_author": "Liu",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "yes",
+   "real_robot": "yes",
+   "summary": "Adapts harness instructions, tools and skills with fixed weights in a real-to-sim copy of a dual-arm cell, then transfers to the real cell: the closest RUA-named work to industry.",
+   "in_survey": true
+  },
+  {
+   "name": "RUAcc-3D",
+   "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+   "arxiv": "2612.11103",
+   "url": "https://arxiv.org/abs/2612.11103",
+   "posted": "2026-12-07",
+   "first_author": "Zhou",
+   "group": "RUA-named",
+   "type": [
+    "system"
+   ],
+   "functions": [
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Co-designs accelerator and harness: its tool layer computes geometry before the agent decides and refuses unsafe or unreachable actions. Measures about 80% of task time in token decoding.",
+   "in_survey": true
+  },
+  {
+   "name": "e2RUA",
+   "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+   "arxiv": "2612.10501",
+   "url": "https://arxiv.org/abs/2612.10501",
+   "posted": "2026-12-07",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "benchmark",
+    "method"
+   ],
+   "functions": [
+    "Improve",
+    "Perceive"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "yes",
+   "real_robot": "no",
+   "summary": "Interleaves visual questions with execution so perception, planning, state tracking and action are scored in the same episodes; models understand far more than they execute. Also evolves one shared harness.",
+   "in_survey": true
+  },
+  {
+   "name": "TouchWAM",
+   "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+   "arxiv": "2612.09653",
+   "url": "https://arxiv.org/abs/2612.09653",
+   "posted": "2026-12-06",
+   "first_author": "Zhou",
+   "group": "RUA-named",
+   "type": [
+    "out of scope"
+   ],
+   "functions": [],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "yes",
+   "summary": "A tactile world-action model that predicts future touch and replans when prediction and measurement differ. Out of scope, kept for comparison: it improves without being an agent that uses the robot as a tool.",
+   "in_survey": true
+  },
+  {
+   "name": "Cléo",
+   "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+   "arxiv": "2612.07934",
+   "url": "https://arxiv.org/abs/2612.07934",
+   "posted": "2026-12-04",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "boundary"
+   ],
+   "functions": [
+    "Improve"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "yes",
+   "summary": "A robot-dev agent: builds a simulation, generates data and trains a fast policy, then hands it to the robot. It reasons at development time, so it sits just outside the RUA definition.",
+   "in_survey": true
+  },
+  {
+   "name": "SpecMotion",
+   "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+   "arxiv": "2612.06860",
+   "url": "https://arxiv.org/abs/2612.06860",
+   "posted": "2026-12-04",
+   "first_author": "Zhang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "The agent states objectives and constraints instead of motions, and a receding-horizon solver finds motions that satisfy them.",
+   "in_survey": true
+  },
+  {
+   "name": "Fast-RUA",
+   "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+   "arxiv": "2612.06021",
+   "url": "https://arxiv.org/abs/2612.06021",
+   "posted": "2026-12-03",
+   "first_author": "Guo",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Post-trains an open model to call dedicated 3D perception tools instead of computing camera geometry in its reasoning, which shortens traces; notes that latency can stretch one task to tens of minutes.",
+   "in_survey": true
+  },
+  {
+   "name": "ManipISA",
+   "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+   "arxiv": "2612.05002",
+   "url": "https://arxiv.org/abs/2612.05002",
+   "posted": "2026-12-03",
+   "first_author": "Ye",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Separates the agent from an execution layer through explicit action semantics, like an instruction-set architecture; the layer checks that targets are reached (5 mm, 5°), at $0.46 per successful task.",
+   "in_survey": true
+  },
+  {
+   "name": "Neso",
+   "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+   "arxiv": "2612.02557",
+   "url": "https://arxiv.org/abs/2612.02557",
+   "posted": "2026-12-01",
+   "first_author": "Li",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Trains an open LLM with reinforcement learning and distillation to issue end-effector commands directly, much as a computer-use agent issues clicks.",
+   "in_survey": true
+  },
+  {
+   "name": "RoboEscape",
+   "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+   "arxiv": "2612.02012",
+   "url": "https://arxiv.org/abs/2612.02012",
+   "posted": "2026-12-01",
+   "first_author": "Ying",
+   "group": "RUA-named",
+   "type": [
+    "benchmark"
+   ],
+   "functions": [
+    "Reason"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "no",
+   "summary": "Generates long-horizon escape rooms whose progress can be checked symbolically; the best model escapes 60% of single-room and 18.8% of multi-room levels.",
+   "in_survey": true
+  },
+  {
+   "name": "X-Harness",
+   "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+   "arxiv": "2611.34778",
+   "url": "https://arxiv.org/abs/2611.34778",
+   "posted": "2026-11-25",
+   "first_author": "Lai",
+   "group": "RUA-named",
+   "type": [
+    "analysis",
+    "method"
+   ],
+   "functions": [
+    "Reason",
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "yes",
+   "real_robot": "yes",
+   "summary": "Pairs VLM reasoning with VLA or world-action skills. Over 470,000 rollouts show that policy-code structure and when the VLM is consulted shift success by tens of points with the same models.",
+   "in_survey": true
+  },
+  {
+   "name": "RUIBench",
+   "title": "RUIBench: What Makes a Good Robot-Use Interface?",
+   "arxiv": "2611.31115",
+   "url": "https://arxiv.org/abs/2611.31115",
+   "posted": "2026-11-23",
+   "first_author": "Chen",
+   "group": "RUA-named",
+   "type": [
+    "benchmark"
+   ],
+   "functions": [
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "yes",
+   "summary": "Isolates the robot-use interface: with perception and control fixed, the interface alone moves a frontier agent from 45% to 81% success; 70–82% of failed episodes still end in a completion claim.",
+   "in_survey": true
+  },
+  {
+   "name": "UniCraft",
+   "title": "Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience",
+   "arxiv": "2611.26376",
+   "url": "https://arxiv.org/abs/2611.26376",
+   "posted": "2026-11-19",
+   "first_author": "Wang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Improve",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "yes",
+   "real_robot": "no",
+   "summary": "Refines a shared skill set and its orchestration policy from heterogeneous interaction feedback, with no demonstrations or weight updates; a patch is kept only if the benchmark’s checks show no regression.",
+   "in_survey": true
+  },
+  {
+   "name": "EmbodyAgent",
+   "title": "EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL",
+   "arxiv": "2611.26196",
+   "url": "https://arxiv.org/abs/2611.26196",
+   "posted": "2026-11-19",
+   "first_author": "Dai",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Post-trains an embodied VLM agent that writes end-effector code, combining distillation, supervised fine-tuning and reinforcement learning.",
+   "in_survey": true
+  },
+  {
+   "name": "PEAR (RURL)",
+   "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+   "arxiv": "2611.18562",
+   "url": "https://arxiv.org/abs/2611.18562",
+   "posted": "2026-11-13",
+   "first_author": "Tang",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Robot-use reinforcement learning run entirely in simulation trains an open reasoning model to issue end-effector poses, then transfers to a real dual-arm robot.",
+   "in_survey": true
+  },
+  {
+   "name": "JustRUA",
+   "title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
+   "arxiv": "2611.16009",
+   "url": "https://arxiv.org/abs/2611.16009",
+   "posted": "2026-11-11",
+   "first_author": "Wang",
+   "group": "RUA-named",
+   "type": [
+    "analysis"
+   ],
+   "functions": [
+    "Act",
+    "Perceive"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "A controlled study of GPT-6-based agents: scene geometry helps more than any other harness change, even with depth predicted from RGB, and many reported gains come from harness choices rather than models.",
+   "in_survey": true
+  },
+  {
+   "name": "DiMuRe",
+   "title": "DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution",
+   "arxiv": "2611.04226",
+   "url": "https://arxiv.org/abs/2611.04226",
+   "posted": "2026-11-03",
+   "first_author": "Yi",
+   "group": "RUA-named",
+   "type": [
+    "method",
+    "benchmark"
+   ],
+   "functions": [
+    "Improve",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "Diagnoses failures and recovers at several levels, calling a VLA only for one bounded skill, grasping. Its LIBERO-Disturb benchmark lifts task success from 58.68% to 77.65% under mid-execution disturbances.",
+   "in_survey": true
+  },
+  {
+   "name": "uni-robot-agent",
+   "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
+   "arxiv": "2611.01560",
+   "url": "https://arxiv.org/abs/2611.01560",
+   "posted": "2026-11-01",
+   "first_author": "Yuan",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Reason"
+   ],
+   "step_loop": "yes",
+   "task_loop": "no",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "A unified harness that runs robot-use agents on open models, aimed at the field’s dependence on frontier proprietary models.",
+   "in_survey": true
+  },
+  {
+   "name": "CaPtain",
+   "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic",
+   "arxiv": "2610.40799",
+   "url": "https://arxiv.org/abs/2610.40799",
+   "posted": "2026-10-29",
+   "first_author": "Fan",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Improve"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Post-trains an open model inside its harness with SFT and RL, credited by a physics critic that reads privileged simulator state; the agent only reaches guarded-motion primitives.",
+   "in_survey": true
+  },
+  {
+   "name": "PAPAV",
+   "title": "Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use",
+   "arxiv": "2610.30108",
+   "url": "https://arxiv.org/abs/2610.30108",
+   "posted": "2026-10-21",
+   "first_author": "Chen",
+   "group": "RUA-named",
+   "type": [
+    "survey"
+   ],
+   "functions": [],
+   "step_loop": "n/a",
+   "task_loop": "n/a",
+   "lifetime_loop": "n/a",
+   "real_robot": "n/a",
+   "summary": "The closest survey: compares computer-use agents, robotic systems and multimodal embodied agents through five functions, Perceive, Anticipate, Plan, Act and Verify. Its benchmark corpus was frozen before the first RUA-term paper.",
+   "in_survey": true
+  },
+  {
+   "name": "OpenRUA",
+   "title": "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies",
+   "arxiv": "2610.02459",
+   "url": "https://arxiv.org/abs/2610.02459",
+   "posted": "2026-10-01",
+   "first_author": "Chu",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Act",
+    "Perceive"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "no",
+   "summary": "An off-the-shelf coding agent with only terminal access to ROS 2 writes perception, motion and success-check code in one program, reaching 99% on CaP-Bench in simulation.",
+   "in_survey": true
+  },
+  {
+   "name": "Robo-Harness K1",
+   "title": "Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation",
+   "arxiv": "2609.29389",
+   "url": "https://arxiv.org/abs/2609.29389",
+   "posted": "2026-09-24",
+   "first_author": "Li",
+   "group": "RUA-named",
+   "type": [
+    "method"
+   ],
+   "functions": [
+    "Perceive",
+    "Act"
+   ],
+   "step_loop": "yes",
+   "task_loop": "yes",
+   "lifetime_loop": "no",
+   "real_robot": "yes",
+   "summary": "Observes that VLMs struggle to turn 2D observations into the 3D relations that motion needs, and gives the agent perception tools to close that gap; the model is then improved by distillation.",
+   "in_survey": true
+  }
+ ]
+}

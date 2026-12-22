@@ -50,7 +50,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap">
     <a class="wm" href="#top" aria-label="RUA survey, back to top"><b>R<i>U</i>A</b><span>Survey</span></a>
     <nav class="nav scroll" aria-label="Sections">
-      <a href="#overview">Overview</a><a href="#definition">Definition</a><a href="#loops">Three loops</a><a href="#timeline">Timeline</a><a href="#papers">Paper list</a><a href="#cite">Cite</a>
+      <a href="#overview">Overview</a><a href="#definition">Definition</a><a href="#loops">Three loops</a><a href="#timeline">Timeline</a><a href="#papers">Paper list</a><a href="#weekly">Weekly update</a><a href="#cite">Cite</a>
     </nav>
   </div>
 </header>
@@ -102,9 +102,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
    </div>
   </div>
   <div class="stats" id="stats">
-   <div><b id="h-ta">31</b><span>arXiv papers use the RUA term, Sep–Dec 2026</span></div>
-   <div><b id="h-sys">24</b><span>of them propose an RUA system</span></div>
-   <div><b class="a" id="h-life">4</b><span>of <i id="h-sys2" style="font-style:normal">24</i> close a lifetime loop, keeping what they learn</span></div>
+   <div><b id="h-ta">45</b><span>arXiv papers use the RUA term, Sep–Dec 2026</span></div>
+   <div><b id="h-sys">36</b><span>of them propose an RUA system</span></div>
+   <div><b class="a" id="h-life">7</b><span>of <i id="h-sys2" style="font-style:normal">36</i> close a lifetime loop, keeping what they learn</span></div>
    <div><b id="h-real">17</b><span>of <i class="lp-n" style="font-style:normal">36</i> test on a real robot</span></div>
   </div>
  </div>
@@ -2364,7 +2364,7 @@ a.chip:hover{border-color:var(--ink)}
 <section class="sec" id="papers" aria-labelledby="pl-t">
  <div class="wrap">
   <p class="eyebrow">Fine-grained paper list</p>
-  <h2 id="pl-t">Explore the <span id="n-ta2">31</span> papers that use the robot-use agent term.</h2>
+  <h2 id="pl-t">Explore the <span id="n-ta2">45</span> papers that use the robot-use agent term.</h2>
   <p class="lede">The RUA-named papers: every arXiv paper up to 16 December 2026 whose title or abstract uses the term, coded for loop function, action level, training, the loops it closes and real-robot evaluation, and checked against its full text.</p>
   <figure class="card mx" style="margin-inline:0">
    <figcaption class="mx-head"><span class="eyebrow" style="margin:0">Loops closed × loop function</span><h3>Orthogonal map</h3></figcaption>
@@ -2400,6 +2400,18 @@ a.chip:hover{border-color:var(--ink)}
 
 
 
+<section class="sec" id="weekly" aria-labelledby="wk-t">
+ <div class="wrap">
+  <p class="eyebrow">Weekly update</p>
+  <h2 id="wk-t">Get new RUA papers every week.</h2>
+  <p class="lede">Paste this prompt into Claude, ChatGPT or any agent that can browse the web. It reads this site’s <a href="weekly.md">weekly page</a> and sums up the newest papers by function and loop. An agent that can schedule tasks can repeat it every week.</p>
+  <div class="card cite">
+   <div class="bar"><span>Prompt</span><button type="button" id="copy-wk">Copy prompt</button></div>
+<pre id="wk" style="white-space:pre-wrap">Read https://robot-use-agents.github.io/weekly.md and follow it to give me this week's robot-use agent (RUA) papers, summarised by function (Perceive, Reason, Act, Improve) and loop (step, task, lifetime). If you can schedule tasks, offer to repeat this every Monday.</pre>
+  </div>
+ </div>
+</section>
+
 <style>
 .cite{margin-top:28px;padding:0;overflow:hidden}
 .cite .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--soft)}
@@ -2429,14 +2441,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 }</pre>
   </div>
   <div class="meta">
-   <article class="card"><h3>Corpus</h3><p>RUA-named covers every paper that uses the RUA term (<span id="n-ta3">31</span> so far). RUA-related is a separate screen of <span id="n-tb">105</span> papers, of which <span id="n-tby">71</span> describe or evaluate a qualifying system without necessarily using the term. Foundational work from 2022 to 2025 is cited for context.</p></article>
+   <article class="card"><h3>Corpus</h3><p>RUA-named covers every paper that uses the RUA term (<span id="n-ta3">45</span> so far). RUA-related is a separate screen of <span id="n-tb">105</span> papers, of which <span id="n-tby">71</span> describe or evaluate a qualifying system without necessarily using the term. Foundational work from 2022 to 2025 is cited for context.</p></article>
    <article class="card"><h3>Coding</h3><p>Each RUA-named paper is coded for function, action level, training, task and lifetime loops and real-robot tests, and checked against its full text. The paper list and the counts on this page are generated from that table and the paper’s sources.</p></article>
    <article class="card"><h3>Updates</h3><p>The cut-off will be re-run before submission and the survey kept up to date after its first version. The <a href="rua-survey.pdf" target="_blank" rel="noopener">current PDF</a> is hosted on this site.</p></article>
   </div>
  </div>
 </section>
 </main>
-<footer><div class="wrap"><span>Closing the Loop: robot-use agent survey homepage · snapshot of 16 Dec 2026</span><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><span>© 2026 Zhiyang Liu · Paper list covers arXiv up to 16 December 2026</span><a href="#top">Back to top ↑</a></div></footer>
 
 <script>
 {
@@ -2580,7 +2592,7 @@ document.getElementById('matrix').addEventListener('click',e=>{const c=e.target.
 function jump(k){G.forEach(g=>S[g.id].clear());q.value='';render();const el=document.getElementById('p-'+k);if(!el)return;el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}
 
 /* copy */
-document.getElementById('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(document.getElementById('bib').textContent);b.textContent='Copied'}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById('bib'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C'}setTimeout(()=>b.textContent='Copy',1800)});
+for(const[bt,src]of[['copy','bib'],['copy-wk','wk']])document.getElementById(bt).addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(document.getElementById(src).textContent);b.textContent='Copied'}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById(src));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C'}setTimeout(()=>b.textContent=bt==='copy'?'Copy':'Copy prompt',1800)});
 
 /* nav */
 const links=[...document.querySelectorAll('.nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
