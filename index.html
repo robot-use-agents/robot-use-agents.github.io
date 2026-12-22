@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .hg{grid-template-columns:minmax(0,1fr)!important;justify-items:center}
 .hero .sum{margin-inline:auto}.hero .btns{justify-content:center}.hero h1{text-wrap:balance}
 .stats{text-align:start}
-.wkbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;margin-top:24px;scroll-margin-top:80px}.wkbox p{margin:0;font-weight:700}.wkbox .btn{font-family:inherit;cursor:pointer}.wkbox pre{width:100%;margin:0;white-space:pre-wrap;font:14px/1.6 var(--mono)}
+#copy-wk{font-family:inherit;cursor:pointer;justify-content:center;min-width:242px}#wk{max-width:760px;margin:16px auto 0;white-space:pre-wrap;text-align:start;font:14px/1.6 var(--mono)}
 @media(max-width:700px){.hbg{opacity:.14}}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
@@ -99,7 +99,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
      <a class="btn pri" href="#papers">Explore the papers <span aria-hidden="true">↓</span></a>
      <a class="btn" href="#cite">BibTeX</a>
      <a class="btn" href="rua-survey.pdf" target="_blank" rel="noopener">Paper (PDF) <span aria-hidden="true">↗</span></a>
+     <button class="btn" type="button" id="copy-wk" title="Copies a prompt that asks your AI agent for this week’s RUA papers">Copy weekly update prompt</button>
     </div>
+    <pre id="wk" hidden>Read https://robot-use-agents.github.io/weekly.md and follow it to give me this week's robot-use agent (RUA) papers, summarised by function (Perceive, Reason, Act, Improve) and loop (step, task, lifetime). If you can schedule tasks, offer to repeat this every Monday.</pre>
    </div>
   </div>
   <div class="stats" id="stats">
@@ -107,11 +109,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
    <div><b id="h-sys">36</b><span>of them propose an RUA system</span></div>
    <div><b class="a" id="h-life">7</b><span>of <i id="h-sys2" style="font-style:normal">36</i> close a lifetime loop, keeping what they learn</span></div>
    <div><b id="h-real">17</b><span>of <i class="lp-n" style="font-style:normal">36</i> test on a real robot</span></div>
-  </div>
-  <div class="wkbox" id="weekly">
-   <p>Get new RUA papers every week from your AI agent</p>
-   <button class="btn" type="button" id="copy-wk">Copy prompt</button>
-   <pre id="wk" hidden>Read https://robot-use-agents.github.io/weekly.md and follow it to give me this week's robot-use agent (RUA) papers, summarised by function (Perceive, Reason, Act, Improve) and loop (step, task, lifetime). If you can schedule tasks, offer to repeat this every Monday.</pre>
   </div>
  </div>
 </section>
@@ -2586,7 +2583,7 @@ document.getElementById('matrix').addEventListener('click',e=>{const c=e.target.
 function jump(k){G.forEach(g=>S[g.id].clear());q.value='';render();const el=document.getElementById('p-'+k);if(!el)return;el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}
 
 /* copy */
-for(const[bt,src]of[['copy','bib'],['copy-wk','wk']])document.getElementById(bt).addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(document.getElementById(src).textContent);b.textContent='Copied'}catch(_){document.getElementById(src).hidden=false;const r=document.createRange();r.selectNodeContents(document.getElementById(src));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C'}setTimeout(()=>b.textContent=bt==='copy'?'Copy':'Copy prompt',1800)});
+for(const[bt,src]of[['copy','bib'],['copy-wk','wk']])document.getElementById(bt).addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(document.getElementById(src).textContent);b.textContent='Copied'}catch(_){document.getElementById(src).hidden=false;const r=document.createRange();r.selectNodeContents(document.getElementById(src));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C'}setTimeout(()=>b.textContent=bt==='copy'?'Copy':'Copy weekly update prompt',1800)});
 
 /* nav */
 const links=[...document.querySelectorAll('.nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
