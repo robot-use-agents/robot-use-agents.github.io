@@ -1,6 +1,6 @@
 # Robot-use agents: weekly update
 
-Papers checked through: 2026-12-16
+Papers checked through: 2026-12-20
 Source: "Closing the Loop: A Survey of Robot-Use Agents" (Zhiyang Liu, 2026), https://robot-use-agents.github.io/
 Full coded list: https://robot-use-agents.github.io/papers.json
 
@@ -37,7 +37,175 @@ Loops:
 
 "n/a" means the paper proposes no RUA system, for example a benchmark or a survey. "Unclear" means the paper gives too little evidence.
 
-## Newest papers (posted 2026-12-03 to 2026-12-16: 31)
+## Newest papers (posted 2026-12-07 to 2026-12-20: 47)
+
+### Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation
+- Link: https://arxiv.org/abs/2612.33569 (posted 2026-12-20, first author Yang)
+- Group: RUA-named, new since the survey; type: benchmark, system
+- Functions: Reason, Act
+- Loops: step n/a; task n/a; lifetime n/a
+- Real robot: no
+- Summary: An agent builds simulated robot tasks from written specifications, checked by critics; on the resulting 40 tasks the best of 10 model configurations succeeds in 55.0% of episodes.
+
+### Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding
+- Link: https://arxiv.org/abs/2612.32974 (posted 2026-12-20, first author Lin)
+- Group: RUA-named, new since the survey; type: method
+- Functions: Perceive, Act
+- Loops: step yes; task yes; lifetime no
+- Real robot: no
+- Summary: Without training, uses the chosen action and object shape to decide when to look again and where to place the gripper, and shifts the next attempt after an empty grasp.
+
+### InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use
+- Link: https://arxiv.org/abs/2612.32891 (posted 2026-12-20, first author Xia)
+- Group: RUA-named, new since the survey; type: system, method
+- Functions: Improve
+- Loops: step yes; task no; lifetime yes
+- Real robot: no
+- Summary: Summarises finished tasks in the background so an agent can keep working within a fixed context limit; it solved 56 of 80 matched tasks, against 49 with unstructured history.
+
+### WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control
+- Link: https://arxiv.org/abs/2612.32725 (posted 2026-12-20, first author Zhao)
+- Group: RUA-related, new since the survey; type: method, system, benchmark
+- Functions: Improve
+- Loops: step yes; task no; lifetime yes
+- Real robot: yes
+- Summary: Agents invent practice tasks for a humanoid and build a verified skill library over a fixed whole-body controller; benchmark success rises from 15% to 67% with practice.
+
+### EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents
+- Link: https://arxiv.org/abs/2612.32395 (posted 2026-12-19, first author Pan)
+- Group: RUA-related, new since the survey; type: method, system
+- Functions: Reason, Improve
+- Loops: step yes; task yes; lifetime yes
+- Real robot: yes
+- Summary: A coding agent for multi-finger hands that previews actions in simulation and keeps verified skills from its own practice; it succeeds in 78.3% of trials on three real tasks.
+
+### AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+- Link: https://arxiv.org/abs/2612.31345 (posted 2026-12-18, first author Li)
+- Group: RUA-named, new since the survey; type: method
+- Functions: Reason, Act
+- Loops: step yes; task no; lifetime no
+- Real robot: yes
+- Summary: Fine-tunes an open vision-language model on its own failed runs, resumed at the turn that caused the failure; it reaches 80.9% on LIBERO-PRO and is tested on real arms.
+
+### Refusal when embodied: Refusal Does Not Reliably Generalize When Models Are Embodied
+- Link: https://arxiv.org/abs/2612.31228 (posted 2026-12-18, first author Leet)
+- Group: RUA-related, new since the survey; type: analysis
+- Functions: Reason
+- Loops: step n/a; task n/a; lifetime n/a
+- Real robot: yes
+- Summary: Tests six frontier models on 19 unsafe tasks: they refuse far less often when commanding a real arm directly than when instructing a VLA, and less still when the cameras are blurred.
+
+### Continual RUA: From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+- Link: https://arxiv.org/abs/2612.31068 (posted 2026-12-18, first author Ma)
+- Group: RUA-named, new since the survey; type: method, system
+- Functions: Perceive, Improve
+- Loops: step yes; task no; lifetime yes
+- Real robot: no
+- Summary: A runtime keeps recording views and manipulation records while the robot moves, so later tasks reuse earlier experience; task completion rises from 91.7% to 99.2% in simulation.
+
+### AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation
+- Link: https://arxiv.org/abs/2612.30655 (posted 2026-12-18, first author Lou)
+- Group: RUA-named, new since the survey; type: method, analysis
+- Functions: Reason, Act
+- Loops: step yes; task no; lifetime no
+- Real robot: no
+- Summary: A computer-use model flies a simulated drone by choosing short paths, a descent site and when to stop, and its failures are traced over 1,750 decisions.
+
+### RDUA: Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators
+- Link: https://arxiv.org/abs/2612.30328 (posted 2026-12-18, first author Rendy)
+- Group: RUA-named, new since the survey; type: method, benchmark
+- Functions: Reason, Improve
+- Loops: step n/a; task n/a; lifetime n/a
+- Real robot: no
+- Summary: A coding agent designs a modular arm and its controller together through repeated simulated trials, with a benchmark of 100 tasks; the controller then runs each trial without the model.
+
+### Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+- Link: https://arxiv.org/abs/2612.30218 (posted 2026-12-18, first author Yan)
+- Group: RUA-related, new since the survey; type: system, benchmark
+- Functions: Improve
+- Loops: step yes; task yes; lifetime no
+- Real robot: no
+- Summary: Pairs a vision-language model with a navigation model that executes local goals, checks progress at several levels, and links past trajectories in a region memory.
+
+### WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
+- Link: https://arxiv.org/abs/2612.30215 (posted 2026-12-18, first author Zhou)
+- Group: RUA-related, new since the survey; type: method, system
+- Functions: Reason
+- Loops: step yes; task no; lifetime no
+- Real robot: no
+- Summary: Adds observation and movement tools to a coding agent and trains its general-purpose model in simulation, raising mean navigation success from 42.7% to 83.4%.
+
+### SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+- Link: https://arxiv.org/abs/2612.29342 (posted 2026-12-17, first author Chen)
+- Group: RUA-named, new since the survey; type: method
+- Functions: n/a
+- Loops: step n/a; task n/a; lifetime n/a
+- Real robot: yes
+- Summary: A small world-action model trained from scratch that drives a robot at 15–30 Hz on one consumer GPU. Not a robot-use agent: its abstract uses the term for contrast.
+
+### WorldRUA: HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
+- Link: https://arxiv.org/abs/2612.29099 (posted 2026-12-17, first author Ma)
+- Group: RUA-related, new since the survey; type: method, analysis
+- Functions: Perceive, Act
+- Loops: step yes; task yes; lifetime no
+- Real robot: no
+- Summary: Keeps the scene, robot and held objects as explicit state in code and checks motions before execution, with no per-task programs or practice; it reaches 71.74% on RoboDojo without hints.
+
+### PEAR-Go: Learning to Use Robots Efficiently
+- Link: https://arxiv.org/abs/2612.29072 (posted 2026-12-17, first author Chen)
+- Group: RUA-named, new since the survey; type: method
+- Functions: Reason
+- Loops: step yes; task no; lifetime no
+- Real robot: no
+- Summary: Trains a robot-controlling reasoning model on short subtasks with a reward that discounts excess thinking, cutting training cost by over 80% while raising LIBERO success from 73.4% to 76.5%.
+
+### Native-RUA: Learning to Use Robots Beyond Action Policies
+- Link: https://arxiv.org/abs/2612.28879 (posted 2026-12-17, first author Wang)
+- Group: RUA-named, new since the survey; type: method
+- Functions: Perceive, Reason
+- Loops: step yes; task yes; lifetime no
+- Real robot: yes
+- Summary: Trains an open 9B vision-language model to write Python subgoals anchored to 3D points from RGB views, halting execution on slips or stalls; it reaches 51.3% success on RoboDojo.
+
+### GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
+- Link: https://arxiv.org/abs/2612.28344 (posted 2026-12-17, first author Huang)
+- Group: RUA-named, new since the survey; type: method, analysis
+- Functions: Improve
+- Loops: step n/a; task n/a; lifetime n/a
+- Real robot: no
+- Summary: Coding agents, given physical facts about each robot hand, develop dexterous-manipulation programs through simulated trials; the finished programs run without the model and reach 80.3% success on Bench2Dex.
+
+### SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
+- Link: https://arxiv.org/abs/2612.28275 (posted 2026-12-17, first author Jia)
+- Group: RUA-related, new since the survey; type: method, system
+- Functions: Act
+- Loops: step yes; task no; lifetime no
+- Real robot: yes
+- Summary: A general-purpose agent submits sequences of 3D waypoints that it can revise in motion, and a disturbance-compensating controller tracks them, so the robot stops less often.
+
+### ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
+- Link: https://arxiv.org/abs/2612.27944 (posted 2026-12-17, first author Yang)
+- Group: RUA-related, new since the survey; type: system, analysis
+- Functions: Perceive, Act
+- Loops: step yes; task no; lifetime no
+- Real robot: yes
+- Summary: Gives a vision-language model only perception and movement tools for four families of navigation tasks, with no training; extra stop checks or backtracking bring no consistent gain.
+
+### COHERE: Scaling Unattended Evolution of Robot-Use Agents in the Real World
+- Link: https://arxiv.org/abs/2612.27471 (posted 2026-12-16, first author Mao)
+- Group: RUA-named, new since the survey; type: method, system
+- Functions: Improve, Reason
+- Loops: step yes; task yes; lifetime yes
+- Real robot: yes
+- Summary: Two-arm robots practise unattended for over 200 robot-hours: one agent does tasks, another resets the scene, and background agents turn episode records into shared skills and tools.
+
+### StreamRUA: Full-Duplex Streaming Robot-Use Agents
+- Link: https://arxiv.org/abs/2612.26902 (posted 2026-12-16, first author Yao)
+- Group: RUA-named, new since the survey; type: method, system
+- Functions: Act
+- Loops: step yes; task yes; lifetime no
+- Real robot: no
+- Summary: Runs each command as soon as the model writes it, and uses local rules just before execution to correct, block or cancel commands that no longer fit the scene.
 
 ### RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
 - Link: https://arxiv.org/abs/2612.25287 (posted 2026-12-15, first author Team)
@@ -246,43 +414,3 @@ Loops:
 - Loops: step yes; task no; lifetime yes
 - Real robot: no
 - Summary: Interleaves visual questions with execution so perception, planning, state tracking and action are scored in the same episodes; models understand far more than they execute. Also evolves one shared harness.
-
-### TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
-- Link: https://arxiv.org/abs/2612.09653 (posted 2026-12-06, first author Zhou)
-- Group: RUA-named; type: out of scope
-- Functions: n/a
-- Loops: step n/a; task n/a; lifetime n/a
-- Real robot: yes
-- Summary: A tactile world-action model that predicts future touch and replans when prediction and measurement differ. Out of scope, kept for comparison: it improves without being an agent that uses the robot as a tool.
-
-### Cléo: From Robot-Use To Robot-Dev Agents
-- Link: https://arxiv.org/abs/2612.07934 (posted 2026-12-04, first author Zhang)
-- Group: RUA-named; type: boundary
-- Functions: Improve
-- Loops: step n/a; task n/a; lifetime n/a
-- Real robot: yes
-- Summary: A robot-dev agent: builds a simulation, generates data and trains a fast policy, then hands it to the robot. It reasons at development time, so it sits just outside the RUA definition.
-
-### SpecMotion: Toward Open-Ended Robot Motion Control
-- Link: https://arxiv.org/abs/2612.06860 (posted 2026-12-04, first author Zhang)
-- Group: RUA-named; type: method
-- Functions: Act, Improve
-- Loops: step yes; task yes; lifetime no
-- Real robot: yes
-- Summary: The agent states objectives and constraints instead of motions, and a receding-horizon solver finds motions that satisfy them.
-
-### Fast-RUA: Post-Training a Real-Time Robot-Use Agent
-- Link: https://arxiv.org/abs/2612.06021 (posted 2026-12-03, first author Guo)
-- Group: RUA-named; type: method
-- Functions: Perceive, Act
-- Loops: step yes; task no; lifetime no
-- Real robot: yes
-- Summary: Post-trains an open model to call dedicated 3D perception tools instead of computing camera geometry in its reasoning, which shortens traces; notes that latency can stretch one task to tens of minutes.
-
-### ManipISA: Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents
-- Link: https://arxiv.org/abs/2612.05002 (posted 2026-12-03, first author Ye)
-- Group: RUA-named; type: method
-- Functions: Act, Improve
-- Loops: step yes; task yes; lifetime no
-- Real robot: no
-- Summary: Separates the agent from an execution layer through explicit action semantics, like an instruction-set architecture; the layer checks that targets are reached (5 mm, 5°), at $0.46 per successful task.
